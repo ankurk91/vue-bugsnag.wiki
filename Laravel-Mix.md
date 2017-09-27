@@ -27,7 +27,7 @@ Vue.use(VueBugsnag);
 ```
 
 **Conditionally require above module in `resources/assets/js/bootstrap.js`**
-```
+```js
 // Yes, we are comparing against a string
 if (process.env.MIX_BUGSNAG_JS_ENABLE === 'true') {
   require('./bugsnag');
