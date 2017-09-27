@@ -1,6 +1,6 @@
 # How to configure Laravel Mix
 
-Note: I assume you have installed Laravel Mix already.
+Note: I assume you have installed [Laravel Mix](https://github.com/JeffreyWay/laravel-mix) already.
 
 **Install this package**
 ```
@@ -54,9 +54,14 @@ Add your bugsnag key in above config.
 npm run dev
 ```
 
+**Tip: extract bugsnag to vendor.js**
+```
+mix.extract(['vue-bugsnag'])
+```
+
 ### How this works
 * We are exposing some variables in our js
-* We are conditionally including the bugsnag
+* We are conditionally including the bugsnag by checking those variables
 * You should set `MIX_BUGSNAG_JS_ENABLE` to false in development
 
 
