@@ -55,7 +55,7 @@ npm run dev
 ```
 
 **Tip: extract bugsnag to vendor.js**
-```
+```js
 // webpack.mix.js
 mix.extract(['vue-bugsnag'])
 ```
