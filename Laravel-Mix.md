@@ -11,7 +11,7 @@ npm install vue-bugsnag --save
 yarn add vue-bugsnag
 ```
 
-**Create the `resources/assets/js/bugsnag.js` file
+**Create the `resources/assets/js/bugsnag.js` file**
 ```js
 import Bugsnag from 'bugsnag-js';
 
