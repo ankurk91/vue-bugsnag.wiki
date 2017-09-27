@@ -1,4 +1,4 @@
-# How to configure Laravel Mix
+# How to configure `vue-bugsnag` in Laravel Mix
 
 Note: I assume you have installed [Laravel Mix](https://github.com/JeffreyWay/laravel-mix) already.
 
