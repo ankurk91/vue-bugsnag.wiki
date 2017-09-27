@@ -38,7 +38,7 @@ if (process.env.MIX_BUGSNAG_JS_ENABLE === 'true') {
 ```
 # Bugsnag Error Reporting 
 # https://docs.bugsnag.com/platforms/php/laravel
-BUGSNAG_API_KEY=
+BUGSNAG_API_KEY=YOUR-API-KEY-GOES-HERE
 BUGSNAG_NOTIFY_RELEASE_STAGES=staging,production
 # Bugsnag js
 # https://docs.bugsnag.com/platforms/browsers/
@@ -60,8 +60,8 @@ npm run dev
 mix.extract(['vue-bugsnag'])
 ```
 
-### How this works
-* We are exposing some variables in our js
+### How this works?
+* We are [exposing](https://www.npmjs.com/package/dotenv) some variables in our js
 * We are conditionally including the bugsnag by checking those variables
 * You should set `MIX_BUGSNAG_JS_ENABLE` to false in development
 
