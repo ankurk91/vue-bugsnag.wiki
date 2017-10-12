@@ -47,7 +47,7 @@ MIX_BUGSNAG_API_KEY=${BUGSNAG_API_KEY}
 MIX_BUGSNAG_NOTIFY_RELEASE_STAGES=${BUGSNAG_NOTIFY_RELEASE_STAGES}
 MIX_APP_ENV=${APP_ENV}
 ```
-Add your bugsnag key in above config.
+Update your bugsnag key in above config.
 
 **Build**
 ```
